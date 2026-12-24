@@ -1,8 +1,8 @@
 name: Build and publish
 
 on:
+  # Not on pushes to main: they never run a heavy build.
   push:
-    branches: [main]
     tags: ['v*']
   pull_request:
   workflow_dispatch:
